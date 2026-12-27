@@ -1,4 +1,5 @@
 import "./styles.css";
+import "./solvey.css";
 
 import { create } from "./tools/create";
 import { scan } from "./tools/scan";
@@ -31,7 +32,13 @@ const show = () => {
     panel = h(
       "section",
       { class: "panel", "aria-labelledby": `${tool.id}-heading` },
-      h("h2", { id: `${tool.id}-heading` }, tool.heading),
+      h(
+        "h1",
+        { id: `${tool.id}-heading` },
+        h("span", {}, "QR studio."),
+        " ",
+        h("b", {}, `${tool.heading}.`),
+      ),
       h("p", { class: "panel__description" }, tool.description),
       body,
     );
