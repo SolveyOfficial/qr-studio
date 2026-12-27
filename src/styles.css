@@ -93,7 +93,7 @@ h3 {
   left: 16px;
   top: -48px;
   padding: 8px 12px;
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--accent);
   color: #000;
 }
@@ -183,11 +183,6 @@ main {
   outline: none;
 }
 
-.panel h2 {
-  margin: 0 0 6px;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-}
-
 .panel__description {
   max-width: 44rem;
   margin: 0 0 20px;
@@ -248,7 +243,7 @@ button {
   min-height: 40px;
   padding: 8px 16px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 0;
   background: var(--surface-3);
   color: var(--text);
   cursor: pointer;
@@ -345,7 +340,7 @@ input[type="number"] {
   min-height: 40px;
   padding: 8px 10px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--surface-2);
   color: var(--text);
 }
@@ -372,7 +367,7 @@ input[type="number"] {
   align-items: flex-start;
   padding: 10px 12px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 0;
   background: var(--surface-2);
   cursor: pointer;
 }
@@ -434,7 +429,7 @@ input[type="number"] {
 .status__error {
   padding: 12px 14px;
   border: 1px solid #5c2a2a;
-  border-radius: 10px;
+  border-radius: 0;
   background: #1f1012;
   color: var(--danger);
 }
@@ -530,7 +525,7 @@ input[type="color"] {
   height: 40px;
   padding: 2px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--surface-2);
   cursor: pointer;
 }
@@ -574,7 +569,7 @@ details > summary {
   margin: 0;
   padding: 10px 12px;
   border: 1px solid #5c4a1f;
-  border-radius: 10px;
+  border-radius: 0;
   background: #1d1709;
   color: #f5d38a;
   font-size: 0.95rem;
@@ -621,7 +616,7 @@ details > summary {
   width: 100%;
   max-width: 340px;
   height: auto;
-  border-radius: 8px;
+  border-radius: 0;
 }
 
 .preview__empty {
@@ -631,8 +626,8 @@ details > summary {
   max-width: 340px;
   aspect-ratio: 1;
   border: 2px dashed var(--border);
-  border-radius: 8px;
-  color: var(--surface-3);
+  border-radius: 0;
+  color: #6a6878;
   font-family: var(--heading-font);
   font-size: 4rem;
   font-weight: 800;
@@ -678,7 +673,7 @@ details > summary {
   margin: 0;
   padding: 10px 12px;
   overflow: auto;
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--surface-2);
   color: var(--text);
   font:
@@ -713,8 +708,8 @@ details > summary {
   min-width: 0;
 }
 
-.scan-inputs h3,
-.result-card h3 {
+.scan-inputs h2,
+.result-card h2 {
   margin: 0;
   font-size: 1.15rem;
 }
@@ -737,7 +732,7 @@ details > summary {
   position: absolute;
   inset: 15%;
   border: 3px solid rgb(255 255 255 / 0.8);
-  border-radius: 16px;
+  border-radius: 0;
   box-shadow: 0 0 0 100vmax rgb(0 0 0 / 0.25);
   pointer-events: none;
 }

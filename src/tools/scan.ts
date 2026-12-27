@@ -28,7 +28,7 @@ export const scan: Tool = {
         h(
           "div",
           { class: "result-card" },
-          h("h3", {}, parsed.title),
+          h("h2", {}, parsed.title),
           parsed.fields.length > 0 &&
             h(
               "dl",
@@ -248,7 +248,7 @@ export const scan: Tool = {
           h(
             "section",
             { class: "options", "aria-labelledby": "camera-heading" },
-            h("h3", { id: "camera-heading" }, "Use your camera"),
+            h("h2", { id: "camera-heading" }, "Use your camera"),
             cameraNote,
             h("div", { class: "actions" }, startButton, stopButton, torchButton),
             cameraField,
@@ -257,7 +257,7 @@ export const scan: Tool = {
           h(
             "section",
             { class: "options", "aria-labelledby": "upload-heading" },
-            h("h3", { id: "upload-heading" }, "Or upload a picture"),
+            h("h2", { id: "upload-heading" }, "Or upload a picture"),
             drop.element,
           ),
         ),
